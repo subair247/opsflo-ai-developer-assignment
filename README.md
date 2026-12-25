@@ -119,7 +119,7 @@ opsflo-ai-developer-assignment/
 ## Installation
 1. Clone the repository:
    ```powershell
-   git clone <YOUR_REPOSITORY_URL>
+   git clone <https://github.com/subair247/opsflo-ai-developer-assignment.git>
    cd opsflo-ai-developer-assignment
    ```
 2. Create and activate a virtual environment:
