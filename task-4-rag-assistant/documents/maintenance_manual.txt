@@ -1,0 +1,15 @@
+Machine: Industrial Conveyor Belt
+Document Type: Maintenance Manual
+
+Routine Maintenance Instructions:
+1. Inspect belt tension regularly to ensure smooth movement without slipping.
+2. Check for unusual vibration or rattling along the conveyor frame.
+3. Inspect roller alignment and confirm all rollers spin freely.
+4. Lubricate moving components such as bearings and chains as required.
+5. Clear dust, debris, and material buildup around the belt path.
+
+Inspection Schedule:
+- Daily: Visual check of belt tracking, debris buildup, and abnormal noise.
+- Weekly: Inspect belt tension and roller alignment.
+- Monthly: Lubricate bearings and inspect motor drive belts for wear.
+- Quarterly: Perform a full mechanical inspection of fasteners, guards, and drive units.

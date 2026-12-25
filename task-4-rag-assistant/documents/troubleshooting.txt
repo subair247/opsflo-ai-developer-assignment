@@ -1,0 +1,24 @@
+Machine: Industrial Conveyor Belt
+Document Type: Troubleshooting Guide
+
+Issue: Unusual Vibration
+Possible Causes:
+- Loose or uneven belt tension.
+- Misaligned rollers or damaged roller bearings.
+- Debris or buildup trapped underneath the belt.
+- Worn drive belts or loose mounting bolts.
+
+Recommended Actions:
+1. Check belt tension and adjust to the specified tension range if loose.
+2. Inspect roller alignment and replace any rollers with seized or noisy bearings.
+3. Examine moving components and mounting fasteners for looseness or wear.
+4. Remove any trapped debris after safely stopping and locking out the equipment.
+
+Issue: Belt Slipping
+Possible Causes:
+- Insufficient belt tension.
+- Oil, grease, or moisture contamination on the drive pulley.
+
+Recommended Actions:
+1. Clean the drive pulley surface and remove contamination.
+2. Adjust belt tension and verify pulley alignment.

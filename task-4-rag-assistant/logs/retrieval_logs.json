@@ -1,0 +1,226 @@
+[
+    {
+        "timestamp": "2026-12-25T12:20:15.435270+00:00",
+        "user_query": "How do I inspect a conveyor belt?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": 5,
+                "source_document": "maintenance_manual.txt",
+                "source_path": "documents\\maintenance_manual.txt",
+                "distance_score": 0.5029,
+                "content": "Machine: Industrial Conveyor Belt\nDocument Type: Maintenance Manual\n\nRoutine Maintenance Instructions:\n1. Inspect belt tension regularly to ensure smooth movement without slipping.\n2. Check for unusual vibration or rattling along the conveyor frame.\n3. Inspect roller alignment and confirm all rollers spin freely.\n4. Lubricate moving components such as bearings and chains as required.\n5. Clear dust, debris, and material buildup around the belt path."
+            },
+            {
+                "chunk_id": 1,
+                "source_document": "machine_safety.txt",
+                "source_path": "documents\\machine_safety.txt",
+                "distance_score": 0.7085,
+                "content": "Machine: Industrial Conveyor Belt & Rotating Equipment\nDocument Type: Safety Instructions"
+            },
+            {
+                "chunk_id": 6,
+                "source_document": "maintenance_manual.txt",
+                "source_path": "documents\\maintenance_manual.txt",
+                "distance_score": 0.8853,
+                "content": "Inspection Schedule:\n- Daily: Visual check of belt tracking, debris buildup, and abnormal noise.\n- Weekly: Inspect belt tension and roller alignment.\n- Monthly: Lubricate bearings and inspect motor drive belts for wear.\n- Quarterly: Perform a full mechanical inspection of fasteners, guards, and drive units."
+            }
+        ],
+        "generated_response": "**How to inspect a conveyor belt**\n\n1. **Daily visual check**  \n   - Look at the belt tracking to ensure it stays centered on the rollers.  \n   - Inspect the belt path for any dust, debris, or material buildup.  \n   - Listen for abnormal noise or rattling that could indicate a problem.\n\n2. **Weekly inspection**  \n   - Measure and confirm belt tension is within the recommended range to prevent slipping.  \n   - Verify roller alignment and make sure all rollers spin freely without wobble.\n\n3. **Monthly maintenance**  \n   - Lubricate bearings and any chains that are part of the belt system.  \n   - Inspect motor drive belts for wear or damage.\n\n4. **Quarterly full mechanical inspection**  \n   - Check all fasteners, guards, and drive units for tightness and integrity.  \n   - Perform a comprehensive mechanical review of the entire conveyor system.\n\n5. **General guidelines**  \n   - Keep the belt path clear of dust, debris, and material buildup.  \n   - Monitor for unusual vibration or rattling along the conveyor frame, which may signal belt or component issues."
+    },
+    {
+        "timestamp": "2026-12-25T12:22:20.136189+00:00",
+        "user_query": "What causes unusual vibration in the conveyor belt?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": 7,
+                "source_document": "troubleshooting.txt",
+                "source_path": "documents\\troubleshooting.txt",
+                "distance_score": 0.3942,
+                "content": "Machine: Industrial Conveyor Belt\nDocument Type: Troubleshooting Guide\n\nIssue: Unusual Vibration\nPossible Causes:\n- Loose or uneven belt tension.\n- Misaligned rollers or damaged roller bearings.\n- Debris or buildup trapped underneath the belt.\n- Worn drive belts or loose mounting bolts."
+            },
+            {
+                "chunk_id": 5,
+                "source_document": "maintenance_manual.txt",
+                "source_path": "documents\\maintenance_manual.txt",
+                "distance_score": 0.8239,
+                "content": "Machine: Industrial Conveyor Belt\nDocument Type: Maintenance Manual\n\nRoutine Maintenance Instructions:\n1. Inspect belt tension regularly to ensure smooth movement without slipping.\n2. Check for unusual vibration or rattling along the conveyor frame.\n3. Inspect roller alignment and confirm all rollers spin freely.\n4. Lubricate moving components such as bearings and chains as required.\n5. Clear dust, debris, and material buildup around the belt path."
+            },
+            {
+                "chunk_id": 8,
+                "source_document": "troubleshooting.txt",
+                "source_path": "documents\\troubleshooting.txt",
+                "distance_score": 1.0044,
+                "content": "Recommended Actions:\n1. Check belt tension and adjust to the specified tension range if loose.\n2. Inspect roller alignment and replace any rollers with seized or noisy bearings.\n3. Examine moving components and mounting fasteners for looseness or wear.\n4. Remove any trapped debris after safely stopping and locking out the equipment.\n\nIssue: Belt Slipping\nPossible Causes:\n- Insufficient belt tension.\n- Oil, grease, or moisture contamination on the drive pulley."
+            }
+        ],
+        "generated_response": "Unusual vibration in the conveyor belt can be caused by:\n\n- Loose or uneven belt tension  \n- Misaligned rollers or damaged roller bearings  \n- Debris or buildup trapped underneath the belt  \n- Worn drive belts or loose mounting bolts"
+    },
+    {
+        "timestamp": "2026-12-25T12:23:11.098180+00:00",
+        "user_query": "How frequently should components be inspected?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": 6,
+                "source_document": "maintenance_manual.txt",
+                "source_path": "documents\\maintenance_manual.txt",
+                "distance_score": 0.8239,
+                "content": "Inspection Schedule:\n- Daily: Visual check of belt tracking, debris buildup, and abnormal noise.\n- Weekly: Inspect belt tension and roller alignment.\n- Monthly: Lubricate bearings and inspect motor drive belts for wear.\n- Quarterly: Perform a full mechanical inspection of fasteners, guards, and drive units."
+            },
+            {
+                "chunk_id": 2,
+                "source_document": "machine_safety.txt",
+                "source_path": "documents\\machine_safety.txt",
+                "distance_score": 1.2358,
+                "content": "Safety Procedures Before Repairs:\n1. Always stop the equipment completely before performing any repair or inspection.\n2. Follow Lockout/Tagout (LOTO) procedures to disconnect and secure the power source.\n3. Confirm that all moving parts have come to a full stop before removing guards.\n4. Wear required personal protective equipment (PPE), including gloves, safety glasses, and safety boots.\n5. Never reach under a moving conveyor belt or bypass safety interlocks."
+            },
+            {
+                "chunk_id": 4,
+                "source_document": "machine_safety.txt",
+                "source_path": "documents\\machine_safety.txt",
+                "distance_score": 1.3044,
+                "content": "Electrical Hazard Warnings:\n- Report exposed wiring, sparks, or burning smells immediately to the electrical maintenance team.\n- Do not operate equipment showing signs of overheating or abnormal electrical tripping."
+            }
+        ],
+        "generated_response": "Components should be inspected on the following schedule:\n\n- **Daily** \u2013 Visual check of belt tracking, debris buildup, and abnormal noise.  \n- **Weekly** \u2013 Inspect belt tension and roller alignment.  \n- **Monthly** \u2013 Lubricate bearings and inspect motor drive belts for wear.  \n- **Quarterly** \u2013 Perform a full mechanical inspection of fasteners, guards, and drive units."
+    },
+    {
+        "timestamp": "2026-12-25T12:24:09.538448+00:00",
+        "user_query": "What is the recommended procedure for sensor calibration?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": 5,
+                "source_document": "maintenance_manual.txt",
+                "source_path": "documents\\maintenance_manual.txt",
+                "distance_score": 1.4359,
+                "content": "Machine: Industrial Conveyor Belt\nDocument Type: Maintenance Manual\n\nRoutine Maintenance Instructions:\n1. Inspect belt tension regularly to ensure smooth movement without slipping.\n2. Check for unusual vibration or rattling along the conveyor frame.\n3. Inspect roller alignment and confirm all rollers spin freely.\n4. Lubricate moving components such as bearings and chains as required.\n5. Clear dust, debris, and material buildup around the belt path."
+            },
+            {
+                "chunk_id": 6,
+                "source_document": "maintenance_manual.txt",
+                "source_path": "documents\\maintenance_manual.txt",
+                "distance_score": 1.4928,
+                "content": "Inspection Schedule:\n- Daily: Visual check of belt tracking, debris buildup, and abnormal noise.\n- Weekly: Inspect belt tension and roller alignment.\n- Monthly: Lubricate bearings and inspect motor drive belts for wear.\n- Quarterly: Perform a full mechanical inspection of fasteners, guards, and drive units."
+            },
+            {
+                "chunk_id": 9,
+                "source_document": "troubleshooting.txt",
+                "source_path": "documents\\troubleshooting.txt",
+                "distance_score": 1.5058,
+                "content": "Recommended Actions:\n1. Clean the drive pulley surface and remove contamination.\n2. Adjust belt tension and verify pulley alignment."
+            }
+        ],
+        "generated_response": "Sufficient information is not available in the provided maintenance documents."
+    },
+    {
+        "timestamp": "2026-12-25T12:25:08.063262+00:00",
+        "user_query": "Who invented the telephone?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": 1,
+                "source_document": "machine_safety.txt",
+                "source_path": "documents\\machine_safety.txt",
+                "distance_score": 1.7282,
+                "content": "Machine: Industrial Conveyor Belt & Rotating Equipment\nDocument Type: Safety Instructions"
+            },
+            {
+                "chunk_id": 2,
+                "source_document": "machine_safety.txt",
+                "source_path": "documents\\machine_safety.txt",
+                "distance_score": 1.8533,
+                "content": "Safety Procedures Before Repairs:\n1. Always stop the equipment completely before performing any repair or inspection.\n2. Follow Lockout/Tagout (LOTO) procedures to disconnect and secure the power source.\n3. Confirm that all moving parts have come to a full stop before removing guards.\n4. Wear required personal protective equipment (PPE), including gloves, safety glasses, and safety boots.\n5. Never reach under a moving conveyor belt or bypass safety interlocks."
+            },
+            {
+                "chunk_id": 4,
+                "source_document": "machine_safety.txt",
+                "source_path": "documents\\machine_safety.txt",
+                "distance_score": 1.9182,
+                "content": "Electrical Hazard Warnings:\n- Report exposed wiring, sparks, or burning smells immediately to the electrical maintenance team.\n- Do not operate equipment showing signs of overheating or abnormal electrical tripping."
+            }
+        ],
+        "generated_response": "Sufficient information is not available in the provided maintenance documents."
+    },
+    {
+        "timestamp": "2026-12-25T12:27:33.056112+00:00",
+        "user_query": "What should I do before performing repairs?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": 2,
+                "source_document": "machine_safety.txt",
+                "source_path": "documents\\machine_safety.txt",
+                "distance_score": 0.8869,
+                "content": "Safety Procedures Before Repairs:\n1. Always stop the equipment completely before performing any repair or inspection.\n2. Follow Lockout/Tagout (LOTO) procedures to disconnect and secure the power source.\n3. Confirm that all moving parts have come to a full stop before removing guards.\n4. Wear required personal protective equipment (PPE), including gloves, safety glasses, and safety boots.\n5. Never reach under a moving conveyor belt or bypass safety interlocks."
+            },
+            {
+                "chunk_id": 6,
+                "source_document": "maintenance_manual.txt",
+                "source_path": "documents\\maintenance_manual.txt",
+                "distance_score": 1.167,
+                "content": "Inspection Schedule:\n- Daily: Visual check of belt tracking, debris buildup, and abnormal noise.\n- Weekly: Inspect belt tension and roller alignment.\n- Monthly: Lubricate bearings and inspect motor drive belts for wear.\n- Quarterly: Perform a full mechanical inspection of fasteners, guards, and drive units."
+            },
+            {
+                "chunk_id": 5,
+                "source_document": "maintenance_manual.txt",
+                "source_path": "documents\\maintenance_manual.txt",
+                "distance_score": 1.1967,
+                "content": "Machine: Industrial Conveyor Belt\nDocument Type: Maintenance Manual\n\nRoutine Maintenance Instructions:\n1. Inspect belt tension regularly to ensure smooth movement without slipping.\n2. Check for unusual vibration or rattling along the conveyor frame.\n3. Inspect roller alignment and confirm all rollers spin freely.\n4. Lubricate moving components such as bearings and chains as required.\n5. Clear dust, debris, and material buildup around the belt path."
+            }
+        ],
+        "generated_response": "Before performing repairs, you should:\n\n1. Stop the equipment completely.  \n2. Follow Lockout/Tagout (LOTO) procedures to disconnect and secure the power source.  \n3. Confirm that all moving parts have come to a full stop before removing guards.  \n4. Wear the required personal protective equipment (PPE), including gloves, safety glasses, and safety boots.  \n5. Never reach under a moving conveyor belt or bypass safety interlocks."
+    },
+    {
+        "timestamp": "2026-12-25T12:28:10.867381+00:00",
+        "user_query": "What should I do if the conveyor belt is slipping?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": 5,
+                "source_document": "maintenance_manual.txt",
+                "source_path": "documents\\maintenance_manual.txt",
+                "distance_score": 0.6376,
+                "content": "Machine: Industrial Conveyor Belt\nDocument Type: Maintenance Manual\n\nRoutine Maintenance Instructions:\n1. Inspect belt tension regularly to ensure smooth movement without slipping.\n2. Check for unusual vibration or rattling along the conveyor frame.\n3. Inspect roller alignment and confirm all rollers spin freely.\n4. Lubricate moving components such as bearings and chains as required.\n5. Clear dust, debris, and material buildup around the belt path."
+            },
+            {
+                "chunk_id": 8,
+                "source_document": "troubleshooting.txt",
+                "source_path": "documents\\troubleshooting.txt",
+                "distance_score": 0.6891,
+                "content": "Recommended Actions:\n1. Check belt tension and adjust to the specified tension range if loose.\n2. Inspect roller alignment and replace any rollers with seized or noisy bearings.\n3. Examine moving components and mounting fasteners for looseness or wear.\n4. Remove any trapped debris after safely stopping and locking out the equipment.\n\nIssue: Belt Slipping\nPossible Causes:\n- Insufficient belt tension.\n- Oil, grease, or moisture contamination on the drive pulley."
+            },
+            {
+                "chunk_id": 9,
+                "source_document": "troubleshooting.txt",
+                "source_path": "documents\\troubleshooting.txt",
+                "distance_score": 0.7255,
+                "content": "Recommended Actions:\n1. Clean the drive pulley surface and remove contamination.\n2. Adjust belt tension and verify pulley alignment."
+            }
+        ],
+        "generated_response": "If the conveyor belt is slipping, follow these steps:\n\n1. **Check and adjust belt tension** \u2013 Ensure the belt is within the specified tension range.  \n2. **Inspect the drive pulley** \u2013 Look for oil, grease, or moisture contamination on the pulley surface.  \n3. **Clean the drive pulley** \u2013 Remove any contamination from the pulley surface.  \n4. **Verify pulley alignment** \u2013 Make sure the pulley is properly aligned with the belt.  \n\nThese actions are derived from the troubleshooting instructions for belt slipping."
+    },
+    {
+        "timestamp": "2026-12-25T12:29:06.857271+00:00",
+        "user_query": "What PPE is required during maintenance?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": 2,
+                "source_document": "machine_safety.txt",
+                "source_path": "documents\\machine_safety.txt",
+                "distance_score": 1.0754,
+                "content": "Safety Procedures Before Repairs:\n1. Always stop the equipment completely before performing any repair or inspection.\n2. Follow Lockout/Tagout (LOTO) procedures to disconnect and secure the power source.\n3. Confirm that all moving parts have come to a full stop before removing guards.\n4. Wear required personal protective equipment (PPE), including gloves, safety glasses, and safety boots.\n5. Never reach under a moving conveyor belt or bypass safety interlocks."
+            },
+            {
+                "chunk_id": 6,
+                "source_document": "maintenance_manual.txt",
+                "source_path": "documents\\maintenance_manual.txt",
+                "distance_score": 1.2925,
+                "content": "Inspection Schedule:\n- Daily: Visual check of belt tracking, debris buildup, and abnormal noise.\n- Weekly: Inspect belt tension and roller alignment.\n- Monthly: Lubricate bearings and inspect motor drive belts for wear.\n- Quarterly: Perform a full mechanical inspection of fasteners, guards, and drive units."
+            },
+            {
+                "chunk_id": 3,
+                "source_document": "machine_safety.txt",
+                "source_path": "documents\\machine_safety.txt",
+                "distance_score": 1.4086,
+                "content": "6. Verify that tools are cleared and all guards are reinstalled before restarting the machine."
+            }
+        ],
+        "generated_response": "The required personal protective equipment (PPE) during maintenance is:\n\n- Gloves  \n- Safety glasses  \n- Safety boots"
+    }
+]

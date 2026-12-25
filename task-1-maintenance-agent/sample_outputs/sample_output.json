@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "complaint": "Motor wiring is damaged",
+        "category": "Electrical",
+        "priority": "High"
+    },
+    {
+        "id": 2,
+        "complaint": "Conveyor belt is making noise",
+        "category": "Mechanical",
+        "priority": "Low"
+    },
+    {
+        "id": 3,
+        "complaint": "Temperature sensor is not responding",
+        "category": "Sensor",
+        "priority": "Medium"
+    },
+    {
+        "id": 4,
+        "complaint": "Machine has stopped due to overheating",
+        "category": "Electrical",
+        "priority": "High"
+    },
+    {
+        "id": 5,
+        "complaint": "Something is wrong with the machine",
+        "category": "Unknown",
+        "priority": "Low"
+    }
+]

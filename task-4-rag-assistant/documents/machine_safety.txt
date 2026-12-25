@@ -1,0 +1,14 @@
+Machine: Industrial Conveyor Belt & Rotating Equipment
+Document Type: Safety Instructions
+
+Safety Procedures Before Repairs:
+1. Always stop the equipment completely before performing any repair or inspection.
+2. Follow Lockout/Tagout (LOTO) procedures to disconnect and secure the power source.
+3. Confirm that all moving parts have come to a full stop before removing guards.
+4. Wear required personal protective equipment (PPE), including gloves, safety glasses, and safety boots.
+5. Never reach under a moving conveyor belt or bypass safety interlocks.
+6. Verify that tools are cleared and all guards are reinstalled before restarting the machine.
+
+Electrical Hazard Warnings:
+- Report exposed wiring, sparks, or burning smells immediately to the electrical maintenance team.
+- Do not operate equipment showing signs of overheating or abnormal electrical tripping.
